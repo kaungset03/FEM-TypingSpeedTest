@@ -1,9 +1,13 @@
+import Header from "./components/Header";
+import Information from "./components/Information";
+import TypingText from "./components/TypingText";
+
 const App = () => {
   return (
-    <div>
-      <header>
-        <h1 className="text-2xl font-semibold text-slate-500">Welcome to My App</h1>
-      </header>
+    <div className="w-full h-full text-neutral-0">
+      <Header />
+      <Information />
+      <TypingText />
     </div>
   );
 };
