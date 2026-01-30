@@ -19,16 +19,16 @@ const Information = () => {
         <div className="flex items-center gap-x-3">
           <h3 className="text-neutral-400">Difficulty:</h3>
           <ul className="flex items-center gap-x-2">
-            <li className="border border-neutral-500 rounded-md px-2">Easy</li>
-            <li className="border border-neutral-500 rounded-md px-2">Medium</li>
-            <li className="border border-blue-400 text-blue-400 rounded-md px-2">Hard</li>
+            <li className="border border-neutral-500 rounded-md px-2 py-1 text-sm">Easy</li>
+            <li className="border border-neutral-500 rounded-md px-2 py-1 text-sm">Medium</li>
+            <li className="border border-blue-400 text-blue-400 rounded-md px-2 py-1 text-sm">Hard</li>
           </ul>
         </div>
         <div className="flex items-center gap-x-3">
           <h3 className="text-neutral-400">Mode:</h3>
           <ul className="flex items-center gap-x-2">
-            <li className="border border-blue-400 text-blue-400 rounded-md px-2">Timed (60s)</li>
-            <li className="border border-neutral-500 rounded-md px-2">Passage</li>
+            <li className="border border-blue-400 text-blue-400 rounded-md px-2 py-1 text-sm">Timed (60s)</li>
+            <li className="border border-neutral-500 rounded-md px-2 py-1 text-sm">Passage</li>
           </ul>
         </div>
       </div>
