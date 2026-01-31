@@ -15,4 +15,32 @@
   --color-green-500: oklch(0.7 0.17 151);
 
   --color-yellow-400: oklch(0.89 0.13 104);
+
+  --font-sora: "Sora", sans-serif;
+}
+
+@font-face {
+  font-family: "Sora";
+  src: url("/assets/fonts/Sora/Sora-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.caret::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.1em;
+  width: 2px;
+  height: 1.1em;
+  background: var(--color-yellow-400);
+  border-radius: 1px;
+  animation: caret-blink 1s step-end infinite;
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
 }
