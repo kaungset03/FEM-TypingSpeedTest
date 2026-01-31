@@ -44,3 +44,31 @@
     opacity: 0;
   }
 }
+
+.result-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-badge::before,
+.result-badge::after {
+  content: "";
+  position: absolute;
+  border-radius: 9999px;
+  background: color-mix(in oklch, var(--color-green-500) 45%, transparent);
+  box-shadow: 0 0 40px color-mix(in oklch, var(--color-green-500) 55%, transparent);
+}
+
+.result-badge::before {
+  width: 96px;
+  height: 96px;
+  opacity: 0.75;
+}
+
+.result-badge::after {
+  width: 96px;
+  height: 96px;
+  opacity: 0.5;
+}
